@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+    int totalDetik;
+    cout << "Masukkan bilangan >1 (satuan detik): ";
+    cin >> totalDetik;
+
+    int hari = totalDetik / 86400;
+    int sisaDetik = totalDetik % 86400;
+
+    int jam = sisaDetik / 3600;
+    sisaDetik %= 3600;
+
+    int menit = sisaDetik / 60;
+    int detik = sisaDetik % 60;
+
+    cout << "\nHasil Konversi:\n";
+    cout << totalDetik << " detik = ";
+    cout << hari << " Hari, ";
+    cout << jam << " Jam, ";
+    cout << menit << " Menit, ";
+    cout << detik << " Detik\n";
+
+    return 0;
+}
